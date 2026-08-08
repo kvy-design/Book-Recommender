@@ -1,0 +1,23 @@
+# Virtual Environments
+.idea/
+.venv/
+venv/
+env/
+
+# Dependencies & Build Files
+book/node_modules/
+book/dist/
+book/.vite/
+
+# Python Cache & Environment Variables
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+
+# System Files
+.DS_Store
+Thumbs.db
+# Database / Index
+books/
+book/
